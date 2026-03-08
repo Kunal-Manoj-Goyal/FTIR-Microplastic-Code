@@ -1,0 +1,154 @@
+# ============================================================================
+# MICROPLASTIC FTIR CLASSIFICATION PROJECT
+# Requirements File
+# ============================================================================
+# 
+# Installation:
+#   pip install -r requirements.txt
+#
+# For development (editable install):
+#   pip install -e .
+#
+# Environment Compatibility:
+#   - Kaggle Notebooks (GPU)
+#   - Google Colab
+#   - Local machine (Windows/Linux/Mac)
+#
+# Python Version: 3.8 - 3.11
+# ============================================================================
+
+# =========================
+# CORE SCIENTIFIC COMPUTING
+# =========================
+numpy>=1.21.0,<2.0.0
+pandas>=1.3.0,<3.0.0
+scipy>=1.7.0,<2.0.0
+
+# =========================
+# MACHINE LEARNING - TRADITIONAL
+# =========================
+scikit-learn>=1.0.0,<2.0.0
+xgboost>=1.5.0,<3.0.0
+lightgbm>=3.3.0,<5.0.0
+
+# =========================
+# DEEP LEARNING
+# =========================
+# PyTorch (Kaggle/Colab have pre-installed, but specify for local)
+torch>=1.10.0,<3.0.0
+torchvision>=0.11.0,<1.0.0
+
+# TensorFlow/Keras (alternative backend - optional)
+# tensorflow>=2.8.0,<3.0.0
+
+# =========================
+# HYPERPARAMETER TUNING
+# =========================
+optuna>=3.0.0,<4.0.0
+optuna-integration>=3.0.0,<4.0.0
+
+# =========================
+# MODEL INTERPRETATION
+# =========================
+shap>=0.41.0,<1.0.0
+captum>=0.5.0,<1.0.0
+
+# =========================
+# SPECTRAL PROCESSING
+# =========================
+# BaselineRemoval for advanced baseline correction
+BaselineRemoval>=0.2.0,<1.0.0
+
+# =========================
+# STATISTICAL ANALYSIS
+# =========================
+statsmodels>=0.13.0,<1.0.0
+pingouin>=0.5.0,<1.0.0
+
+# =========================
+# VISUALIZATION
+# =========================
+matplotlib>=3.5.0,<4.0.0
+seaborn>=0.11.0,<1.0.0
+plotly>=5.5.0,<6.0.0
+
+# =========================
+# DATA HANDLING
+# =========================
+# For reading various file formats
+openpyxl>=3.0.0,<4.0.0
+xlrd>=2.0.0,<3.0.0
+
+# For reading R .RData files (OpenSpecy dataset)
+pyreadr>=0.4.0,<1.0.0
+rpy2>=3.4.0,<4.0.0; platform_system != "Windows"
+
+# =========================
+# PROGRESS AND LOGGING
+# =========================
+tqdm>=4.62.0,<5.0.0
+rich>=12.0.0,<14.0.0
+colorlog>=6.0.0,<7.0.0
+
+# =========================
+# CONFIGURATION MANAGEMENT
+# =========================
+pyyaml>=6.0,<7.0
+python-dotenv>=0.19.0,<2.0.0
+hydra-core>=1.2.0,<2.0.0
+
+# =========================
+# SERIALIZATION & CHECKPOINTING
+# =========================
+joblib>=1.1.0,<2.0.0
+cloudpickle>=2.0.0,<3.0.0
+h5py>=3.6.0,<4.0.0
+
+# =========================
+# UTILITIES
+# =========================
+click>=8.0.0,<9.0.0
+python-dateutil>=2.8.0,<3.0.0
+pathlib2>=2.3.0,<3.0.0; python_version < "3.4"
+
+# =========================
+# TESTING (Development Only)
+# =========================
+pytest>=7.0.0,<8.0.0
+pytest-cov>=3.0.0,<5.0.0
+
+# =========================
+# JUPYTER/NOTEBOOK SUPPORT
+# =========================
+ipykernel>=6.0.0,<7.0.0
+ipywidgets>=7.6.0,<9.0.0
+notebook>=6.4.0,<8.0.0
+
+# =========================
+# TYPE CHECKING (Development Only)
+# =========================
+mypy>=0.950,<2.0.0
+types-PyYAML>=6.0.0,<7.0.0
+
+# ============================================================================
+# NOTES FOR DIFFERENT ENVIRONMENTS
+# ============================================================================
+#
+# KAGGLE:
+#   Most packages are pre-installed. Only need to pip install:
+#   - BaselineRemoval
+#   - pyreadr (for OpenSpecy .RData files)
+#   - pingouin (statistical tests)
+#   - optuna-integration
+#
+# COLAB:
+#   Similar to Kaggle. May need:
+#   - BaselineRemoval
+#   - pyreadr
+#   - pingouin
+#
+# LOCAL:
+#   Full installation recommended:
+#   pip install -r requirements.txt
+#
+# ============================================================================
